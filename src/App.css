@@ -1,0 +1,171 @@
+/* =========================
+   BASE GENERAL
+========================= */
+
+body {
+  background: #f5f7fb;
+  font-family: Arial, sans-serif;
+  color: #111;
+}
+
+/* =========================
+   NAVBAR (extra mejora visual)
+========================= */
+
+.navbar {
+  padding: 15px 0;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero-section {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  color: white;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #7c3aed,
+    #111827
+  );
+
+  background-size: 300% 300%;
+  animation: gradientMove 10s ease infinite;
+}
+
+/* animación suave del fondo */
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.hero-section h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+}
+
+.hero-section p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+/* botón hero */
+.hero-section .btn {
+  padding: 12px 25px;
+  border-radius: 12px;
+  font-weight: bold;
+}
+
+/* =========================
+   SECCIONES GENERALES
+========================= */
+
+.container h2 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.container p {
+  color: #555;
+}
+
+/* =========================
+   CARDS (CURSOS Y FEATURES)
+========================= */
+
+.card {
+  border: none;
+  border-radius: 18px;
+  padding: 20px;
+  transition: all 0.3s ease;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+/* títulos dentro de cards */
+.card h4,
+.card h5 {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* =========================
+   TESTIMONIOS
+========================= */
+
+.bg-light {
+  background: #eef2ff !important;
+}
+
+.bg-light .card {
+  background: white;
+  border-left: 5px solid #2563eb;
+}
+
+/* texto testimonio */
+.bg-light .card h6 {
+  margin-top: 10px;
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* =========================
+   BOTONES
+========================= */
+
+.btn {
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+  background: #0f172a !important;
+  color: white;
+  font-size: 14px;
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+h1, h2, h3 {
+  letter-spacing: 0.5px;
+}
+
+/* =========================
+   RESPONSIVE (CELULAR)
+========================= */
+
+@media (max-width: 768px) {
+
+  .hero-section h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero-section p {
+    font-size: 1rem;
+  }
+
+  .card {
+    margin-bottom: 15px;
+  }
+}
